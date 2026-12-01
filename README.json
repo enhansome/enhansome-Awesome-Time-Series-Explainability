@@ -105,7 +105,7 @@
             "id": 1163640402,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-17T16:47:07Z",
+            "last_commit": "2026-11-29T22:38:30Z",
             "open_issues": 0,
             "owner": "feruzoripov",
             "repo": "tsgap",
@@ -1088,7 +1088,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T19:30:05.817Z",
+    "last_updated": "2026-12-01T00:16:49.960Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of (post-hoc) XAI for time series",
